@@ -1,0 +1,21 @@
+id,title,author,price,branch,semester,image
+1,Python Programming,Guido van Rossum,350,Computer,4,python.jpg
+2,Java Programming,Herbert Schildt,450,Computer,4,java.jpg
+3,Database Management System,Korth,400,Computer,4,dbms.jpg
+4,Computer Networks,Forouzan,500,Computer,5,cn.jpg
+5,Operating System,Galvin,480,Computer,5,os.jpg 
+6,Wings of Fire,A P J Abdul Kalam,299,General,1,wings.jpg
+7,The Diary of a Young Girl,Anne Frank,350,General,1,diary.jpg
+8,Long Walk to Freedom,Nelson Mandela,450,General,1,mandela.jpg
+9,My Experiments with Truth,Mahatma Gandhi,300,General,1,gandhi.jpg
+10,The Discovery of India,Jawaharlal Nehru,420,General,1,discovery.jpg
+11,India After Gandhi,Ramachandra Guha,550,General,1,india_after.jpg
+12,History of Modern India,Bipan Chandra,400,General,1,modern_india.jpg
+13,Sapiens,Yuval Noah Harari,650,General,1,sapiens.jpg
+14,Atomic Habits,James Clear,499,General,1,atomic.jpg
+15,Ikigai,Hector Garcia,399,General,1,ikigai.jpg
+16,The Power of Your Subconscious Mind,Joseph Murphy,350,General,1,power.jpg
+17,The 7 Habits of Highly Effective People,Stephen Covey,520,General,1,habits7.jpg
+18,Rich Dad Poor Dad,Robert Kiyosaki,450,General,1,richdad.jpg
+19,The Psychology of Money,Morgan Housel,480,General,1,psychology_money.jpg
+20,Think and Grow Rich,Napoleon Hill,420,General,1,thinkgrow.jpg
